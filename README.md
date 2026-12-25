@@ -19,7 +19,7 @@ The report studies a family of transverse-field Ising chains, approximates their
 Requires Python 3.11 or 3.12.
 
 ```bash
-git clone <this-repository-url>
+git clone https://github.com/JaimeM10/QML-Ising-DMRG.git
 cd QML-Ising-DMRG
 python3.12 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
