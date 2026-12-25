@@ -1,0 +1,4 @@
+instance,L,j,b_x (Quimb),g = 2 b_x / j,regime
+A,12,1.0,0.2,0.4,ordered (g < 1)
+B,12,1.0,0.5,1.0,critical (g = 1)
+C,12,1.0,0.8,1.6,disordered (g > 1)
